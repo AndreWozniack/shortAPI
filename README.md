@@ -4,7 +4,7 @@ Uma implementação muito curta de uma API simples em Node.js (Express).
 
 **O que faz**
 
-- Recebe webhooks via `POST /webhook` com payload JSON `{ "id": 123, "mensagem": "Olá" }`.
+- Recebe webhooks via `POST /webhook` com payload JSON `{ "id": ID, "mensagem": TEXTO }`.
 - Valida que `id` é número e `mensagem` é string.
 - Armazena as entradas em memória e persiste em `data.json` (array de objetos).
 - Endpoints disponíveis:
@@ -29,8 +29,12 @@ npm install express
 2. Inicie o servidor:
 
 ```bash
-node index.js
-```
+npm run dev
+``` 
+ou
+```bash
+npm run start
+``` 
 
 3. Teste com `curl`:
 
@@ -46,10 +50,4 @@ curl http://localhost:3000/mensagens
 **Observações**
 
 - Esta implementação é intencionalmente mínima: persiste os dados escrevendo o arquivo inteiro em cada gravação e mantém um array em memória.
-- Não usar em produção sem melhorar concorrência, segurança, validação e armazenamento (por exemplo, um banco de dados).
 
-Se quiser, eu posso:
-
-- adicionar `npm start` no `package.json`;
-- proteger contra duplicatas de `id` mantendo o comportamento atual (retorna `409` se já existir);
-- adicionar testes ou exemplo em JavaScript para enviar webhooks programaticamente.
