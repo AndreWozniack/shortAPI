@@ -1,0 +1,28 @@
+{
+  "name": "shortapi",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node index.js",
+    "dev": "nodemon --ignore data.json index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AndreWozniack/shortAPI.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/AndreWozniack/shortAPI/issues"
+  },
+  "homepage": "https://github.com/AndreWozniack/shortAPI#readme",
+  "description": "",
+  "dependencies": {
+    "express": "^5.2.1",
+    "node": "^20.19.6"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  }
+}
